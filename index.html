@@ -38,7 +38,7 @@ if (location.protocol === 'http:') {
   // Nhúng gia phả và chuyển tiếp các link mở thẳng: ?p=..., ?tin=..., ?them=...
   var f = document.createElement('iframe');
   f.title = 'Gia Phả Dòng Họ Lê';
-  f.allow = 'clipboard-write; fullscreen';
+  f.allow = 'clipboard-write; fullscreen; web-share';
   f.src = APP;
   document.body.appendChild(f);
 }
